@@ -2,7 +2,7 @@
 
 ## About Me
 
-Computer Engineering Graduate
+Computer Engineering Student
 
 I am interested in Software Development and Backend Development. I enjoy learning new technologies and building practical projects.
 
