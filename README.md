@@ -1,16 +1,34 @@
-## Hi there 👋
+# Rachi Daf
 
-<!--
-**rachi-daf/rachi-daf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Computer Engineering Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in Software Development and Backend Development. I enjoy learning new technologies and building practical projects.
+
+## Technical Skills
+Programming Languages:** C, Python, Java
+Web Technologies:** HTML, CSS, JavaScript
+Database:** SQL, MySQL
+Tools:** Git, GitHub
+
+## Projects
+
+1. Fake News Detection
+
+2. Automated Railway Data Engineering Pipeline for Train Delay Analytics
+
+3. Integrated Platform for Crowdsourced Ocean Hazard Reporting and Social Media Analytics
+
+## Certifications
+
+- Cisco Python
+- AWS
+- MongoDB Atlas
+- Oracle Academy
+
+## Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/rachi-daf-8b40b8403/
+
+
